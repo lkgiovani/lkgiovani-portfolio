@@ -6,7 +6,7 @@ services:
       context: .
       dockerfile: Dockerfile
     ports:
-      - "3000:80"
+      - "127.0.0.1:3000:80"
     restart: unless-stopped
     networks:
       - portfolio-network
@@ -16,7 +16,7 @@ services:
       context: .
       dockerfile: Dockerfile.dev
     ports:
-      - "3001:5173"
+      - "127.0.0.1:3001:5173"
     volumes:
       - .:/app
       - /app/node_modules
